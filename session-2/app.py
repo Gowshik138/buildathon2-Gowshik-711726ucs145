@@ -12,7 +12,6 @@ def home():
     return render_template("index.html", messages=messages)
 
 
-# About page
 @app.route("/about")
 def about():
     return """
@@ -21,8 +20,6 @@ def about():
     <a href="/">Home</a>
     """
 
-
-# Hello page
 @app.route("/hello/<name>")
 def hello(name):
     return f"""
