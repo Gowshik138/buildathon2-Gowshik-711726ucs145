@@ -30,8 +30,6 @@ def hello(name):
     <a href="/">Home</a>
     """
 
-
-# Guestbook form submission
 @app.route("/sign", methods=["POST"])
 def sign():
 
